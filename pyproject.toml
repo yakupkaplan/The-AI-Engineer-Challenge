@@ -5,10 +5,13 @@ description = "gpt-like-a-dev"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "anthropic",
     "fastapi>=0.115.12",
-    "jupyter>=1.1.1",
+    #"jupyter>=1.1.1",
     "openai",
     "pydantic>=2.11.4",
     "uvicorn>=0.34.2",
+    "python-dotenv>=1.0.0",
     "python-multipart>=0.0.18",
+    "ipykernel>=7.3.0",
 ]
