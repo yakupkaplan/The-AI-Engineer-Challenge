@@ -361,6 +361,57 @@ Then rerun your vibe check and document:
 
 </details>
 
+---
+
+## 📝 Git Commit Message Convention
+
+This project follows the **Conventional Commits** specification. Every commit message must have this structure:
+
+```
+<type>(<scope>): <short summary>
+
+[optional body]
+
+[optional footer]
+```
+
+### Types
+
+| Type | When to use |
+|------|-------------|
+| `feat` | A new feature |
+| `fix` | A bug fix |
+| `docs` | Documentation changes only |
+| `style` | Formatting, missing semicolons, etc. — no logic change |
+| `refactor` | Code change that is neither a fix nor a feature |
+| `test` | Adding or updating tests |
+| `chore` | Build process, dependency updates, tooling |
+
+### Scope (optional)
+
+Use the area of the codebase affected, e.g. `api`, `frontend`, `docs`, `config`.
+
+### Rules
+
+- Use the **imperative mood** in the summary: *"add feature"* not *"added feature"*
+- Keep the summary line under **72 characters**
+- Do **not** end the summary with a period
+- Reference issues or PRs in the footer: `Closes #42`
+
+### Examples
+
+```
+feat(frontend): add suggestion chips to welcome screen
+
+fix(api): return 400 when message body is empty
+
+docs(readme): add commit message convention section
+
+chore(frontend): bump next.js to 14.2.35
+```
+
+---
+
 ### 🎉 Congratulations! 
 
 You just deployed your first LLM-powered application! 🚀🚀🚀 Get on linkedin and post your results and experience! Make sure to tag us at @AIMakerspace!
